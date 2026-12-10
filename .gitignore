@@ -1,0 +1,63 @@
+# oh-my-pi: per-user local settings (shared project settings stay tracked)
+.omp/settings.local.json
+
+# Credentials used inside the devcontainer
+.netrc
+.env
+.env.*
+
+# Python virtualenv (a named volume in the devcontainer)
+.venv/
+
+# Node modules
+node_modules/
+
+# Build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# Trash directories
+.Trash-*/
+.trash/
+trash/
+yarn-error.log*
+
+# Docker and compose artifacts (managed by compose-broker on host)
+.docker/
+
+# Editor and OS clutter
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+*.code-workspace
+
+# oh-my-pi local artifacts
+local://
+*.local.md

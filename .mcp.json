@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "compose": {
+            "command": "socat",
+            "args": ["STDIO", "UNIX-CONNECT:/run/compose-broker/broker.sock"]
+        },
+        "chrome-devtools": {
+            "command": "bunx",
+            "args": ["-y", "chrome-devtools-mcp@latest", "--no-usage-statistics", "--browser-url=http://172.17.0.1:9223"]
+        }
+    }
+}
